@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>University Registration Form</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>University Portal Registration</h2>
+
+<form aria-label="University Registration Form">
+    
+    <fieldset>
+        <legend>Personal Information</legend>
+
+        <label for="name">Full Name *</label>
+        <input type="text" id="name" required>
+
+        <label for="email">Email *</label>
+        <input type="email" id="email" required>
+
+        <label for="phone">Phone Number *</label>
+        <input type="tel" id="phone" pattern="[0-9]{11}" placeholder="03001234567" required>
+    </fieldset>
+
+    <fieldset>
+        <legend>Account Details</legend>
+
+        <label for="password">Password *</label>
+        <input type="password" id="password" required>
+
+        <label for="confirm">Confirm Password *</label>
+        <input type="password" id="confirm" required>
+    </fieldset>
+
+    <fieldset>
+        <legend>Program Selection</legend>
+
+        <label>Choose Program *</label>
+        <input type="radio" id="cs" name="program" required>
+        <label for="cs">BS Computer Science</label>
+
+        <input type="radio" id="se" name="program">
+        <label for="se">BS Software Engineering</label>
+
+        <input type="radio" id="it" name="program">
+        <label for="it">BS Information Technology</label>
+    </fieldset>
+
+    <fieldset>
+        <legend>Preferences</legend>
+        <label>
+            <input type="checkbox" id="news"> Receive Email Notifications
+        </label>
+        <label>
+            <input type="checkbox" id="updates"> Receive University Updates
+        </label>
+    </fieldset>
+
+    <button type="submit">Register</button>
+</form>
+
+</body>
+</html>
